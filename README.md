@@ -57,6 +57,10 @@ Then follow `docs/pipeline_reference.md`, which has the commands for each step: 
 - Piper voices come with their own licenses. Check the license of any voice before you reuse audio generated from it.
 - This is one training run on one model.
 
+## License
+
+MIT. See `LICENSE`.
+
 ## Thanks
 
 Thanks to the Berkeley Speech Group, Chenxu Guo and Jiachen Lian for their guidance.
