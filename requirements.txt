@@ -1,0 +1,16 @@
+# Core synthetic speech generation.
+# Note: Piper generation also needs the `piper` CLI and `espeak-ng` CLI available.
+piper-tts>=1.2.0
+
+# OpenAI transcription baseline.
+openai>=1.0.0
+
+# Qwen2.5-Omni baseline, checkpoint evaluation, and SFT harness.
+torch>=2.5.0
+transformers>=4.56.0
+accelerate>=0.34.0
+soundfile>=0.12.1
+qwen-omni-utils>=0.0.8
+
+# Parameter-efficient fine-tuning for the SFT harness.
+peft>=0.12.0

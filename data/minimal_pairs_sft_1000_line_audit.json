@@ -1,0 +1,104 @@
+{
+  "manifest_path": "data/minimal_pairs_sft_1000.jsonl",
+  "rows_inspected": 1000,
+  "flagged_row_count": 0,
+  "reason_counts": {},
+  "context_subtype_counts": {
+    "word_isolated": 100,
+    "neutral": 300,
+    "supportive": 300,
+    "generic_instructional": 299,
+    "semantic_misleading": 1
+  },
+  "misleading_context_subtype_counts": {
+    "generic_instructional": 299,
+    "semantic_misleading": 1
+  },
+  "generic_instructional_misleading_count": 299,
+  "semantic_misleading_count": 1,
+  "duplicate_target_confusable_sentence_context_count": 0,
+  "top_repeated_pair_ids": [
+    {
+      "pair_id": "age__urge",
+      "count": 12
+    },
+    {
+      "pair_id": "act__ant",
+      "count": 12
+    },
+    {
+      "pair_id": "bail__sale",
+      "count": 12
+    },
+    {
+      "pair_id": "band__bound",
+      "count": 12
+    },
+    {
+      "pair_id": "arc__arm",
+      "count": 12
+    },
+    {
+      "pair_id": "back__buck",
+      "count": 12
+    },
+    {
+      "pair_id": "assisted__assisting",
+      "count": 12
+    },
+    {
+      "pair_id": "bait__bat",
+      "count": 12
+    },
+    {
+      "pair_id": "array__earn",
+      "count": 12
+    },
+    {
+      "pair_id": "arise__guys",
+      "count": 12
+    },
+    {
+      "pair_id": "abundance__abundant",
+      "count": 12
+    },
+    {
+      "pair_id": "ago__ego",
+      "count": 11
+    },
+    {
+      "pair_id": "aging__aiming",
+      "count": 11
+    },
+    {
+      "pair_id": "backs__packs",
+      "count": 11
+    },
+    {
+      "pair_id": "back__ban",
+      "count": 10
+    },
+    {
+      "pair_id": "bark__shark",
+      "count": 9
+    },
+    {
+      "pair_id": "arms__army",
+      "count": 8
+    },
+    {
+      "pair_id": "ball__haul",
+      "count": 8
+    },
+    {
+      "pair_id": "banned__bend",
+      "count": 6
+    },
+    {
+      "pair_id": "acted__active",
+      "count": 6
+    }
+  ],
+  "flagged_rows": [],
+  "status": "line_audit_only_no_audio_generated"
+}

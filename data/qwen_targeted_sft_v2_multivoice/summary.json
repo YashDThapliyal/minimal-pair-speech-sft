@@ -1,0 +1,27 @@
+{
+  "source": "data/qwen_targeted_sft_v2.jsonl",
+  "new_voice_outputs": {
+    "en_US-lessac-medium": {
+      "manifest_path": "data/qwen_targeted_sft_v2_multivoice/lessac_medium.jsonl",
+      "num_examples": 572,
+      "split_counts": {
+        "train": 484,
+        "dev": 88
+      }
+    },
+    "en_US-ryan-high": {
+      "manifest_path": "data/qwen_targeted_sft_v2_multivoice/ryan_high.jsonl",
+      "num_examples": 572,
+      "split_counts": {
+        "train": 484,
+        "dev": 88
+      }
+    }
+  },
+  "existing_amy_metadata": "outputs/qwen_targeted_sft_v2/metadata.jsonl",
+  "combined_expected_counts": {
+    "train": 1452,
+    "dev": 264
+  },
+  "status": "manifest_only_no_audio_generated"
+}

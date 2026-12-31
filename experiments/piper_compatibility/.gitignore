@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+models/*
+!models/.gitkeep
+
+audio/*
+!audio/.gitkeep
+
+metadata/*
+!metadata/.gitkeep
+
+reports/*
+!reports/.gitkeep
+

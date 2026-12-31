@@ -1,0 +1,52 @@
+{
+  "manifest_path": "data/qwen_multivoice_acoustic_probe/ryan_high.jsonl",
+  "total_rows": 48,
+  "split_counts": {
+    "probe_multivoice": 48
+  },
+  "context_type_counts": {
+    "misleading": 12,
+    "supportive": 12,
+    "neutral": 24
+  },
+  "context_subtype_counts": {
+    "semantic_misleading": 12,
+    "supportive": 12,
+    "neutral": 24
+  },
+  "misleading_context_subtype_counts": {
+    "semantic_misleading": 12
+  },
+  "semantic_misleading_count": 12,
+  "generic_instructional_misleading_count": 0,
+  "duplicate_count": 0,
+  "train_test_exact_overlap_count": 0,
+  "train_test_pair_overlap_count": 0,
+  "words_shorter_than_min_length_count": 0,
+  "blocked_sensitive_word_count": 0,
+  "abbreviation_or_nonstandard_count": 0,
+  "proper_name_count": 0,
+  "homophone_spelling_count": 0,
+  "accent_dependent_count": 0,
+  "top_repeated_pair_ids": [
+    {
+      "pair_id": "cab__cap",
+      "count": 24
+    },
+    {
+      "pair_id": "pen__pin",
+      "count": 24
+    }
+  ],
+  "flagged_examples": [],
+  "flagged_example_count": 0,
+  "issues": {
+    "duplicate_count": 0,
+    "train_test_exact_overlap_count": 0,
+    "train_test_pair_overlap_count": 0,
+    "flagged_example_count": 0,
+    "quality_flag_counts": {}
+  },
+  "issue_count": 0,
+  "status": "manifest_validation_only_no_audio_generated"
+}

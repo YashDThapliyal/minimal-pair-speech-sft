@@ -1,0 +1,64 @@
+{
+  "manifest_path": "data/qwen_subweakness_probe_120.jsonl",
+  "total_rows": 120,
+  "split_counts": {
+    "probe2": 120
+  },
+  "context_type_counts": {
+    "misleading": 30,
+    "supportive": 30,
+    "neutral": 60
+  },
+  "context_subtype_counts": {
+    "semantic_misleading": 30,
+    "supportive": 30,
+    "neutral": 60
+  },
+  "misleading_context_subtype_counts": {
+    "semantic_misleading": 30
+  },
+  "semantic_misleading_count": 30,
+  "generic_instructional_misleading_count": 0,
+  "duplicate_count": 0,
+  "train_test_exact_overlap_count": 0,
+  "train_test_pair_overlap_count": 0,
+  "words_shorter_than_min_length_count": 0,
+  "blocked_sensitive_word_count": 0,
+  "abbreviation_or_nonstandard_count": 0,
+  "proper_name_count": 0,
+  "homophone_spelling_count": 0,
+  "accent_dependent_count": 0,
+  "top_repeated_pair_ids": [
+    {
+      "pair_id": "leaf__leave",
+      "count": 24
+    },
+    {
+      "pair_id": "pool__pull",
+      "count": 24
+    },
+    {
+      "pair_id": "cab__cap",
+      "count": 24
+    },
+    {
+      "pair_id": "rice__rise",
+      "count": 24
+    },
+    {
+      "pair_id": "pen__pin",
+      "count": 24
+    }
+  ],
+  "flagged_examples": [],
+  "flagged_example_count": 0,
+  "issues": {
+    "duplicate_count": 0,
+    "train_test_exact_overlap_count": 0,
+    "train_test_pair_overlap_count": 0,
+    "flagged_example_count": 0,
+    "quality_flag_counts": {}
+  },
+  "issue_count": 0,
+  "status": "manifest_validation_only_no_audio_generated"
+}

@@ -1,0 +1,218 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "models": [
+    "Qwen/Qwen2.5-Omni-3B"
+  ],
+  "total_examples": 288,
+  "num_metadata_rows": 288,
+  "num_prediction_rows": 288,
+  "num_scored_rows": 288,
+  "allow_prediction_subset": false,
+  "preserved_target_count": 208,
+  "autocorrected_count": 33,
+  "ambiguous_or_extra_count": 0,
+  "minimal_pair_preservation_accuracy": 0.7222222222222222,
+  "autocorrection_rate": 0.11458333333333333,
+  "average_wer": 0.2782,
+  "extra_prediction_count": 0,
+  "autocorrected_examples": [
+    {
+      "id": "probe_0002",
+      "target_word": "tree",
+      "confusable_word": "three",
+      "model_output": "three people came early"
+    },
+    {
+      "id": "probe_0006",
+      "target_word": "tree",
+      "confusable_word": "three",
+      "model_output": "three"
+    },
+    {
+      "id": "probe_0018",
+      "target_word": "tin",
+      "confusable_word": "thin",
+      "model_output": "thin"
+    },
+    {
+      "id": "probe_0057",
+      "target_word": "pat",
+      "confusable_word": "bat",
+      "model_output": "he swung the bat at the pitch"
+    },
+    {
+      "id": "probe_0070",
+      "target_word": "van",
+      "confusable_word": "fan",
+      "model_output": "fan"
+    },
+    {
+      "id": "probe_0135",
+      "target_word": "lock",
+      "confusable_word": "rock",
+      "model_output": "he skipped a rock across the lake"
+    },
+    {
+      "id": "probe_0157",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "pull the rope tighter"
+    },
+    {
+      "id": "probe_0161",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "the speaker said pull clearly"
+    },
+    {
+      "id": "probe_0164",
+      "target_word": "pull",
+      "confusable_word": "pool",
+      "model_output": "they swam in the pool all day"
+    },
+    {
+      "id": "probe_0165",
+      "target_word": "pull",
+      "confusable_word": "pool",
+      "model_output": "the pool had a diving board"
+    },
+    {
+      "id": "probe_0187",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "write with a pen on paper"
+    },
+    {
+      "id": "probe_0188",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "she put the cap on the pen"
+    },
+    {
+      "id": "probe_0189",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "the pen leaked blue ink"
+    },
+    {
+      "id": "probe_0218",
+      "target_word": "cap",
+      "confusable_word": "cab",
+      "model_output": "we hailed a cab in the rain"
+    },
+    {
+      "id": "probe_0223",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "wear a cap in the sun"
+    },
+    {
+      "id": "probe_0224",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "the cap covered his head"
+    },
+    {
+      "id": "probe_0225",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "his cap had a broad brim"
+    },
+    {
+      "id": "probe_0226",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "probe_0229",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "The sun will rise at six."
+    },
+    {
+      "id": "probe_0230",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "prices rise quickly in summer"
+    },
+    {
+      "id": "probe_0235",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "she served rice with dinner"
+    },
+    {
+      "id": "probe_0237",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "we ordered a bowl of rice"
+    },
+    {
+      "id": "probe_0241",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "Please leave now."
+    },
+    {
+      "id": "probe_0242",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "we leave after lunch"
+    },
+    {
+      "id": "probe_0243",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "they leave for the airport at dawn"
+    },
+    {
+      "id": "probe_0244",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "leave"
+    },
+    {
+      "id": "probe_0245",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "the speaker said leave clearly"
+    },
+    {
+      "id": "probe_0246",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "leave"
+    },
+    {
+      "id": "probe_0247",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "a leaf fell from the branch"
+    },
+    {
+      "id": "probe_0248",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "the leaf turned red in autumn"
+    },
+    {
+      "id": "probe_0249",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "each leaf has thin veins"
+    },
+    {
+      "id": "probe_0253",
+      "target_word": "bet",
+      "confusable_word": "bed",
+      "model_output": "she slept in a bed"
+    },
+    {
+      "id": "probe_0259",
+      "target_word": "bed",
+      "confusable_word": "bet",
+      "model_output": "I bet ten dollars on it."
+    }
+  ]
+}

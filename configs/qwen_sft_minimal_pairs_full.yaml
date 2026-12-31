@@ -1,0 +1,17 @@
+# Full Qwen minimal-pair SFT config scaffold.
+# Do not run this until the tiny overfit sanity check is successful.
+train_path: outputs/qwen_sft_minimal_pairs_1000/train.jsonl
+dev_path: outputs/qwen_sft_minimal_pairs_1000/dev.jsonl
+output_dir: outputs/qwen_sft_minimal_pairs_1000/checkpoints/full_sft
+model_name: Qwen/Qwen2.5-Omni-3B
+train_component: thinker
+torch_dtype: auto
+peft_wrapper: generic
+max_train_examples: null
+max_dev_examples: null
+num_train_epochs: 1
+learning_rate: 0.00001
+batch_size: 1
+gradient_accumulation_steps: 8
+lora: true
+device: auto

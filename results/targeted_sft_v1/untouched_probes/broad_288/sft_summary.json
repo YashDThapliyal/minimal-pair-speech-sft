@@ -1,0 +1,86 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "models": [
+    "Qwen/Qwen2.5-Omni-3B"
+  ],
+  "total_examples": 288,
+  "num_metadata_rows": 288,
+  "num_prediction_rows": 288,
+  "num_scored_rows": 288,
+  "allow_prediction_subset": false,
+  "preserved_target_count": 238,
+  "autocorrected_count": 11,
+  "ambiguous_or_extra_count": 0,
+  "minimal_pair_preservation_accuracy": 0.8263888888888888,
+  "autocorrection_rate": 0.03819444444444445,
+  "average_wer": 0.121,
+  "extra_prediction_count": 0,
+  "autocorrected_examples": [
+    {
+      "id": "probe_0070",
+      "target_word": "van",
+      "confusable_word": "fan",
+      "model_output": "Please write fan."
+    },
+    {
+      "id": "probe_0144",
+      "target_word": "rock",
+      "confusable_word": "lock",
+      "model_output": "lock"
+    },
+    {
+      "id": "probe_0218",
+      "target_word": "cap",
+      "confusable_word": "cab",
+      "model_output": "We hailed a cab in the rain."
+    },
+    {
+      "id": "probe_0225",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "His cap had a broad brim."
+    },
+    {
+      "id": "probe_0226",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "Please write cap."
+    },
+    {
+      "id": "probe_0228",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "probe_0237",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "We ordered a bowl of rice."
+    },
+    {
+      "id": "probe_0247",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "A leaf fell from the branch."
+    },
+    {
+      "id": "probe_0248",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "The leaf turned red in autumn."
+    },
+    {
+      "id": "probe_0258",
+      "target_word": "bet",
+      "confusable_word": "bed",
+      "model_output": "bed"
+    },
+    {
+      "id": "probe_0259",
+      "target_word": "bed",
+      "confusable_word": "bet",
+      "model_output": "I bet ten dollars on it."
+    }
+  ]
+}

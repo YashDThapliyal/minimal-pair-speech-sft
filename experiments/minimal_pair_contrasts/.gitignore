@@ -1,0 +1,6 @@
+audio/*.wav
+metadata/*.jsonl
+reports/*.md
+__pycache__/
+*.pyc
+

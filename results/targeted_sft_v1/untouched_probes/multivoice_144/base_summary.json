@@ -1,0 +1,176 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "models": [
+    "Qwen/Qwen2.5-Omni-3B"
+  ],
+  "total_examples": 144,
+  "num_metadata_rows": 144,
+  "num_prediction_rows": 144,
+  "num_scored_rows": 144,
+  "allow_prediction_subset": false,
+  "preserved_target_count": 106,
+  "autocorrected_count": 26,
+  "ambiguous_or_extra_count": 0,
+  "minimal_pair_preservation_accuracy": 0.7361111111111112,
+  "autocorrection_rate": 0.18055555555555555,
+  "average_wer": 0.1905,
+  "extra_prediction_count": 0,
+  "autocorrected_examples": [
+    {
+      "id": "subprobe_0061",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap kept the sun off her face"
+    },
+    {
+      "id": "subprobe_0062",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "he wore a cap during lunch"
+    },
+    {
+      "id": "subprobe_0063",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "she bought a blue cap"
+    },
+    {
+      "id": "subprobe_0067",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap was repeated"
+    },
+    {
+      "id": "subprobe_0069",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "subprobe_0072",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "subprobe_0110",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "he wrote the note with a pen"
+    },
+    {
+      "id": "subprobe_0111",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "she filled the form using a pen"
+    },
+    {
+      "id": "subprobe_0113",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "she used a pen for the map"
+    },
+    {
+      "id": "subprobe_0115",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen was repeated"
+    },
+    {
+      "id": "subprobe_0117",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen"
+    },
+    {
+      "id": "subprobe_0118",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen please"
+    },
+    {
+      "id": "subprobe_0120",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen"
+    },
+    {
+      "id": "mv_lessac_medium_0003",
+      "target_word": "cap",
+      "confusable_word": "cab",
+      "model_output": "they traveled downtown by cab"
+    },
+    {
+      "id": "mv_ryan_high_0002",
+      "target_word": "cap",
+      "confusable_word": "cab",
+      "model_output": "we hailed a cab near the station"
+    },
+    {
+      "id": "mv_ryan_high_0014",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "he wore a cap during lunch"
+    },
+    {
+      "id": "mv_ryan_high_0020",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "I heard cap today"
+    },
+    {
+      "id": "mv_ryan_high_0021",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "mv_ryan_high_0023",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "Repeat cap now."
+    },
+    {
+      "id": "mv_ryan_high_0024",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "mv_ryan_high_0039",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "she filled the form using a pen"
+    },
+    {
+      "id": "mv_ryan_high_0042",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "I found a small pen."
+    },
+    {
+      "id": "mv_ryan_high_0043",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen was repeated"
+    },
+    {
+      "id": "mv_ryan_high_0045",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen"
+    },
+    {
+      "id": "mv_ryan_high_0046",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen please"
+    },
+    {
+      "id": "mv_ryan_high_0048",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen"
+    }
+  ]
+}

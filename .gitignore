@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Generated dataset runs
+runs/
+outputs/
+
+# Generated experiment artifacts
+experiments/**/audio/*
+!experiments/**/audio/.gitkeep
+experiments/**/metadata/*
+!experiments/**/metadata/.gitkeep
+experiments/**/reports/*
+!experiments/**/reports/.gitkeep
+experiments/**/models/*
+!experiments/**/models/.gitkeep
+experiments/**/.venv/
+experiments/**/.agentlens/
+
+# Local scratch files
+main*.pdf
+external/
+tmp/

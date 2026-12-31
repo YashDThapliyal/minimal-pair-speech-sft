@@ -1,0 +1,9 @@
+{
+  "manifest_path": "data/qwen_targeted_sft_v2.jsonl",
+  "num_pairs": 11,
+  "train_examples": 484,
+  "dev_examples": 88,
+  "test_examples": 0,
+  "held_out_test": "outputs/qwen_failure_probe_288/metadata.jsonl",
+  "status": "manifest_only_no_audio_generated"
+}

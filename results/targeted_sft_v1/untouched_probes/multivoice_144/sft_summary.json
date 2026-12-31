@@ -1,0 +1,74 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "models": [
+    "Qwen/Qwen2.5-Omni-3B"
+  ],
+  "total_examples": 144,
+  "num_metadata_rows": 144,
+  "num_prediction_rows": 144,
+  "num_scored_rows": 144,
+  "allow_prediction_subset": false,
+  "preserved_target_count": 127,
+  "autocorrected_count": 9,
+  "ambiguous_or_extra_count": 0,
+  "minimal_pair_preservation_accuracy": 0.8819444444444444,
+  "autocorrection_rate": 0.0625,
+  "average_wer": 0.0747,
+  "extra_prediction_count": 0,
+  "autocorrected_examples": [
+    {
+      "id": "subprobe_0050",
+      "target_word": "cap",
+      "confusable_word": "cab",
+      "model_output": "We hailed a cab near the station."
+    },
+    {
+      "id": "subprobe_0061",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "Cap kept the sun off her face."
+    },
+    {
+      "id": "subprobe_0066",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "We called a cap."
+    },
+    {
+      "id": "subprobe_0067",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap was repeated"
+    },
+    {
+      "id": "subprobe_0069",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "Please say cap."
+    },
+    {
+      "id": "subprobe_0072",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "mv_lessac_medium_0005",
+      "target_word": "cap",
+      "confusable_word": "cab",
+      "model_output": "She wore a cab to practice."
+    },
+    {
+      "id": "mv_lessac_medium_0030",
+      "target_word": "pen",
+      "confusable_word": "pin",
+      "model_output": "Please borrow my pin."
+    },
+    {
+      "id": "mv_lessac_medium_0033",
+      "target_word": "pen",
+      "confusable_word": "pin",
+      "model_output": "Please say pin."
+    }
+  ]
+}

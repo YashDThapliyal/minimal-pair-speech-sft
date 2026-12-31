@@ -1,0 +1,18 @@
+# One-step MPS integration smoke test for the current targeted multi-voice
+# experiment.  An 18 GB M3 Pro can complete this proof step, but it cannot
+# sustain an 8-example audio-backprop run without severe memory compression.
+train_path: outputs/qwen_targeted_sft_v2_multivoice/combined/formatted/train.jsonl
+dev_path: outputs/qwen_targeted_sft_v2_multivoice/combined/formatted/dev.jsonl
+output_dir: runs/qwen_targeted_sft_v2_multivoice/mps_smoke/checkpoints/adapter
+model_name: Qwen/Qwen2.5-Omni-3B
+train_component: thinker
+torch_dtype: float16
+peft_wrapper: generic
+max_train_examples: 1
+max_dev_examples: 1
+num_train_epochs: 1
+learning_rate: 0.00001
+batch_size: 1
+gradient_accumulation_steps: 1
+lora: true
+device: mps

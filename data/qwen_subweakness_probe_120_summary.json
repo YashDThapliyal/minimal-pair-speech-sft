@@ -1,0 +1,21 @@
+{
+  "manifest_path": "data/qwen_subweakness_probe_120.jsonl",
+  "num_pairs": 5,
+  "num_directions": 10,
+  "num_examples": 120,
+  "context_counts": {
+    "misleading": 30,
+    "supportive": 30,
+    "neutral": 60
+  },
+  "target_position_counts": {
+    "initial": 40,
+    "medial": 40,
+    "final": 40
+  },
+  "protected_manifests": [
+    "data/qwen_failure_probe_288.jsonl",
+    "data/qwen_targeted_sft_v2.jsonl"
+  ],
+  "status": "manifest_only_no_audio_generated"
+}

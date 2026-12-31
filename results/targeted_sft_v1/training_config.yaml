@@ -1,0 +1,17 @@
+# Canonical cloud-GPU configuration for the targeted multi-voice SFT run.
+# Use only after the CUDA tiny-overfit stage succeeds.
+train_path: outputs/qwen_targeted_sft_v2_multivoice/combined/formatted/train.jsonl
+dev_path: outputs/qwen_targeted_sft_v2_multivoice/combined/formatted/dev.jsonl
+output_dir: runs/qwen_targeted_sft_v2_multivoice/full_cuda/checkpoints/adapter
+model_name: Qwen/Qwen2.5-Omni-3B
+train_component: thinker
+torch_dtype: bfloat16
+peft_wrapper: generic
+max_train_examples: null
+max_dev_examples: null
+num_train_epochs: 3
+learning_rate: 0.00001
+batch_size: 1
+gradient_accumulation_steps: 8
+lora: true
+device: cuda

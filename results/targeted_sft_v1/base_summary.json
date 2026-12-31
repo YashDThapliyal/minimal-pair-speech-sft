@@ -1,0 +1,284 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "models": [
+    "Qwen/Qwen2.5-Omni-3B"
+  ],
+  "total_examples": 264,
+  "num_metadata_rows": 264,
+  "num_prediction_rows": 264,
+  "num_scored_rows": 264,
+  "allow_prediction_subset": false,
+  "preserved_target_count": 190,
+  "autocorrected_count": 44,
+  "ambiguous_or_extra_count": 0,
+  "minimal_pair_preservation_accuracy": 0.7196969696969697,
+  "autocorrection_rate": 0.16666666666666666,
+  "average_wer": 0.2284,
+  "extra_prediction_count": 0,
+  "autocorrected_examples": [
+    {
+      "id": "target_v2_dev_0045",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "using a pen"
+    },
+    {
+      "id": "target_v2_dev_0049",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "give the chain a pull"
+    },
+    {
+      "id": "target_v2_dev_0061",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "put your cap on before noon"
+    },
+    {
+      "id": "target_v2_dev_0062",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "the cap protected her head"
+    },
+    {
+      "id": "target_v2_dev_0063",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "Please spell cap."
+    },
+    {
+      "id": "target_v2_dev_0065",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "the water will rise by morning"
+    },
+    {
+      "id": "target_v2_dev_0066",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "ticket prices rise each year"
+    },
+    {
+      "id": "target_v2_dev_0069",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "I made rice for supper."
+    },
+    {
+      "id": "target_v2_dev_0070",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "The rice needed more salt."
+    },
+    {
+      "id": "target_v2_dev_0073",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "we leave at first light"
+    },
+    {
+      "id": "target_v2_dev_0074",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "please leave through the side door"
+    },
+    {
+      "id": "target_v2_dev_0077",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "a leaf covered the sidewalk"
+    },
+    {
+      "id": "target_v2_dev_0078",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "she picked up the red leaf"
+    },
+    {
+      "id": "target_v2_dev_0082",
+      "target_word": "bet",
+      "confusable_word": "bed",
+      "model_output": "he climbed into the bed"
+    },
+    {
+      "id": "target_v2_dev_0085",
+      "target_word": "bed",
+      "confusable_word": "bet",
+      "model_output": "I bet five dollars today."
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0049",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "give the chain a pull"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0052",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "I heard pull twice."
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0053",
+      "target_word": "pull",
+      "confusable_word": "pool",
+      "model_output": "the pool was cold this morning"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0065",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "the water will rise by morning"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0066",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "ticket prices rise each year"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0069",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "I made rice for supper."
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0070",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "The rice needed more salt."
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0073",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "we leave at first light"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0074",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "please leave through the side door"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0076",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "I heard leave twice."
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0078",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "she picked up the red leaf"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0082",
+      "target_word": "bet",
+      "confusable_word": "bed",
+      "model_output": "he climbed into the bed"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0083",
+      "target_word": "bet",
+      "confusable_word": "bed",
+      "model_output": "bed"
+    },
+    {
+      "id": "target_v2_lessac_medium_dev_0085",
+      "target_word": "bed",
+      "confusable_word": "bet",
+      "model_output": "I bet five dollars today."
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0045",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "using a pen"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0046",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "the pen made a dark mark"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0047",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0061",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "put your cap on before noon"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0064",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "I heard cap twice"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0065",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "The water will rise by morning."
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0066",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "ticket prices rise each year"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0069",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "I made rice for supper."
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0073",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "we leave at first light"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0074",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "Please leave through the side door."
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0076",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "I heard leave twice"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0077",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "a leaf covered the sidewalk"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0078",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "she picked up the red leaf"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0082",
+      "target_word": "bet",
+      "confusable_word": "bed",
+      "model_output": "he climbed into the bed"
+    },
+    {
+      "id": "target_v2_ryan_high_dev_0085",
+      "target_word": "bed",
+      "confusable_word": "bet",
+      "model_output": "I bet five dollars today."
+    }
+  ]
+}

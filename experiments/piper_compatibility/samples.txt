@@ -1,0 +1,11 @@
+I want three apples.
+The cat sat on the mat.
+She sells sea shells.
+The quick brown fox jumps over the lazy dog.
+Can you recognize phonemes from synthetic speech?
+Please call me when the package arrives.
+We recorded every sentence in the quiet room.
+This experiment tests speech synthesis and phoneme labels.
+English vowels can change with stress and context.
+The researcher compared audio with IPA-style annotations.
+

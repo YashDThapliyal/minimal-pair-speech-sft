@@ -1,0 +1,13 @@
+{
+  "manifest_path": "data/qwen_failure_probe_288.jsonl",
+  "num_pairs": 24,
+  "num_directions": 48,
+  "num_examples": 288,
+  "context_counts": {
+    "misleading": 144,
+    "neutral": 48,
+    "supportive": 48,
+    "word_isolated": 48
+  },
+  "status": "manifest_only_no_audio_generated"
+}

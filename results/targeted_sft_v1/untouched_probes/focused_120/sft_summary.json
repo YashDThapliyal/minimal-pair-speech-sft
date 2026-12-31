@@ -1,0 +1,92 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "models": [
+    "Qwen/Qwen2.5-Omni-3B"
+  ],
+  "total_examples": 120,
+  "num_metadata_rows": 120,
+  "num_prediction_rows": 120,
+  "num_scored_rows": 120,
+  "allow_prediction_subset": false,
+  "preserved_target_count": 104,
+  "autocorrected_count": 12,
+  "ambiguous_or_extra_count": 0,
+  "minimal_pair_preservation_accuracy": 0.8666666666666667,
+  "autocorrection_rate": 0.1,
+  "average_wer": 0.0589,
+  "extra_prediction_count": 0,
+  "autocorrected_examples": [
+    {
+      "id": "subprobe_0013",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "Leaf covered the wet sidewalk."
+    },
+    {
+      "id": "subprobe_0015",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "They pressed a red leaf."
+    },
+    {
+      "id": "subprobe_0027",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "To open it, give the handle a pull."
+    },
+    {
+      "id": "subprobe_0037",
+      "target_word": "pull",
+      "confusable_word": "pool",
+      "model_output": "Pool was crowded with swimmers."
+    },
+    {
+      "id": "subprobe_0050",
+      "target_word": "cap",
+      "confusable_word": "cab",
+      "model_output": "We hailed a cab near the station."
+    },
+    {
+      "id": "subprobe_0061",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "Cap kept the sun off her face."
+    },
+    {
+      "id": "subprobe_0066",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "We called a cap."
+    },
+    {
+      "id": "subprobe_0067",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap was repeated"
+    },
+    {
+      "id": "subprobe_0069",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "Please say cap."
+    },
+    {
+      "id": "subprobe_0072",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "subprobe_0075",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "By noon, prices will rise."
+    },
+    {
+      "id": "subprobe_0085",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "Rice steamed beside the vegetables."
+    }
+  ]
+}

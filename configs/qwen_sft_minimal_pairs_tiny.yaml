@@ -1,0 +1,16 @@
+# Tiny overfit sanity-check config for Qwen minimal-pair SFT.
+train_path: outputs/qwen_sft_minimal_pairs_1000/train.jsonl
+dev_path: outputs/qwen_sft_minimal_pairs_1000/dev.jsonl
+output_dir: outputs/qwen_sft_minimal_pairs_1000/checkpoints/tiny_overfit
+model_name: Qwen/Qwen2.5-Omni-3B
+train_component: thinker
+torch_dtype: auto
+peft_wrapper: generic
+max_train_examples: 16
+max_dev_examples: 16
+num_train_epochs: 3
+learning_rate: 0.00001
+batch_size: 1
+gradient_accumulation_steps: 1
+lora: true
+device: auto

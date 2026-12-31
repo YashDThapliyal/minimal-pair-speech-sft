@@ -1,0 +1,13 @@
+{
+  "model_name": "Qwen/Qwen2.5-Omni-3B",
+  "train_path": "outputs/qwen_targeted_sft_v2_multivoice/combined/formatted/train.jsonl",
+  "dev_path": "outputs/qwen_targeted_sft_v2_multivoice/combined/formatted/dev.jsonl",
+  "run_dir": "runs/qwen_targeted_sft_v2_multivoice/colab_full_cuda_v1",
+  "gpu": "NVIDIA A100-SXM4-40GB, 40960 MiB",
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.56.2",
+  "peft": "0.17.1",
+  "accelerate": "1.10.1",
+  "qwen_omni_utils": "0.0.8"
+}

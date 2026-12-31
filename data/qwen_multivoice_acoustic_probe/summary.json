@@ -1,0 +1,27 @@
+{
+  "source": "data/qwen_subweakness_probe_120.jsonl",
+  "target_pairs": [
+    "cab__cap",
+    "pen__pin"
+  ],
+  "new_voice_outputs": {
+    "en_US-lessac-medium": {
+      "manifest_path": "data/qwen_multivoice_acoustic_probe/lessac_medium.jsonl",
+      "num_examples": 48,
+      "pair_counts": {
+        "cab__cap": 24,
+        "pen__pin": 24
+      }
+    },
+    "en_US-ryan-high": {
+      "manifest_path": "data/qwen_multivoice_acoustic_probe/ryan_high.jsonl",
+      "num_examples": 48,
+      "pair_counts": {
+        "cab__cap": 24,
+        "pen__pin": 24
+      }
+    }
+  },
+  "existing_amy_control_metadata": "outputs/qwen_subweakness_probe_120/metadata.jsonl",
+  "status": "manifest_only_no_audio_generated"
+}

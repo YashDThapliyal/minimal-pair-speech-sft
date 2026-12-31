@@ -1,0 +1,200 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "models": [
+    "Qwen/Qwen2.5-Omni-3B"
+  ],
+  "total_examples": 120,
+  "num_metadata_rows": 120,
+  "num_prediction_rows": 120,
+  "num_scored_rows": 120,
+  "allow_prediction_subset": false,
+  "preserved_target_count": 80,
+  "autocorrected_count": 30,
+  "ambiguous_or_extra_count": 0,
+  "minimal_pair_preservation_accuracy": 0.6666666666666666,
+  "autocorrection_rate": 0.25,
+  "average_wer": 0.2072,
+  "extra_prediction_count": 0,
+  "autocorrected_examples": [
+    {
+      "id": "subprobe_0002",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "we must leave before the show"
+    },
+    {
+      "id": "subprobe_0003",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "at sunset everyone will leave"
+    },
+    {
+      "id": "subprobe_0008",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "I heard leave today."
+    },
+    {
+      "id": "subprobe_0010",
+      "target_word": "leaf",
+      "confusable_word": "leave",
+      "model_output": "leave please"
+    },
+    {
+      "id": "subprobe_0013",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "leaf covered the wet sidewalk"
+    },
+    {
+      "id": "subprobe_0014",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "she picked up a leaf by the pond"
+    },
+    {
+      "id": "subprobe_0015",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "they pressed a red leaf"
+    },
+    {
+      "id": "subprobe_0019",
+      "target_word": "leave",
+      "confusable_word": "leaf",
+      "model_output": "leaf was repeated"
+    },
+    {
+      "id": "subprobe_0026",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "we must pull the curtain aside"
+    },
+    {
+      "id": "subprobe_0027",
+      "target_word": "pool",
+      "confusable_word": "pull",
+      "model_output": "to open it give the handle a pull"
+    },
+    {
+      "id": "subprobe_0037",
+      "target_word": "pull",
+      "confusable_word": "pool",
+      "model_output": "pool was crowded with swimmers"
+    },
+    {
+      "id": "subprobe_0039",
+      "target_word": "pull",
+      "confusable_word": "pool",
+      "model_output": "the children splashed in the pool"
+    },
+    {
+      "id": "subprobe_0061",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap kept the sun off her face"
+    },
+    {
+      "id": "subprobe_0062",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "he wore a cap during lunch"
+    },
+    {
+      "id": "subprobe_0063",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "she bought a blue cap"
+    },
+    {
+      "id": "subprobe_0067",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap was repeated"
+    },
+    {
+      "id": "subprobe_0069",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "subprobe_0072",
+      "target_word": "cab",
+      "confusable_word": "cap",
+      "model_output": "cap"
+    },
+    {
+      "id": "subprobe_0074",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "the river may rise before morning"
+    },
+    {
+      "id": "subprobe_0075",
+      "target_word": "rice",
+      "confusable_word": "rise",
+      "model_output": "by noon prices will rise"
+    },
+    {
+      "id": "subprobe_0085",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "rice steamed beside the vegetables"
+    },
+    {
+      "id": "subprobe_0086",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "she served rice with curry"
+    },
+    {
+      "id": "subprobe_0087",
+      "target_word": "rise",
+      "confusable_word": "rice",
+      "model_output": "they shared a bowl of rice"
+    },
+    {
+      "id": "subprobe_0110",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "he wrote the note with a pen"
+    },
+    {
+      "id": "subprobe_0111",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "she filled the form using a pen"
+    },
+    {
+      "id": "subprobe_0113",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "she used a pen for the map"
+    },
+    {
+      "id": "subprobe_0115",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen was repeated"
+    },
+    {
+      "id": "subprobe_0117",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen"
+    },
+    {
+      "id": "subprobe_0118",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen please"
+    },
+    {
+      "id": "subprobe_0120",
+      "target_word": "pin",
+      "confusable_word": "pen",
+      "model_output": "pen"
+    }
+  ]
+}
